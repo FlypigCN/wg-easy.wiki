@@ -64,6 +64,7 @@ server {
 ```bash
 $ docker exec -it nginx /bin/sh
 
+cd /etc/nginx/servers/
 cp wg-easy.conf /etc/nginx/conf.d/.
 
 $ certbot --nginx --non-interactive --agree-tos -m webmaster@google.com -d ⚠️wg-easy.myhomelab.com
